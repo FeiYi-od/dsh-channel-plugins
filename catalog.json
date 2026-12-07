@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-07T18:49:43.952Z",
+  "plugins": [
+    {
+      "id": "dsh-channel-bilibili",
+      "name": "B 站接入通道（dsh-channel-bilibili）",
+      "platform": "bilibili",
+      "version": "0.1.8",
+      "description": "B 站接入通道：登录、私信轮询、直播弹幕，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.8.tgz",
+      "sha256": "7fa3fb11a3d8a00dec4be055138b1b0eb0c52aaed015ba91d6d80b4c88eb4fb5"
+    },
+    {
+      "id": "dsh-channel-wechat",
+      "name": "微信接入通道（dsh-channel-wechat）",
+      "platform": "wechat",
+      "version": "0.1.0",
+      "description": "微信真实账号接入通道：多后端纯协议适配器（WeChatPadPro / agent-wechat，预留 gewechat / onebot11-bridge），通过本地回环 HTTP 把消息交给消费者插件（零人设、零记忆、零回复判断、零主动日程）",
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-wechat-0.1.0.tgz",
+      "sha256": "a199cd49889d5959ae62e0395a355cbcc32e2480587fbd64f63ae23ffed2f714"
+    },
+    {
+      "id": "dsh-channel-zhihu",
+      "name": "知乎接入通道（dsh-channel-zhihu）",
+      "platform": "zhihu",
+      "version": "0.1.0",
+      "description": "知乎接入通道：扫码登录、评论/通知轮询、私信收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-zhihu-0.1.0.tgz",
+      "sha256": "43a8e2afd7c4c60a9458927cb07d5d48bddd2a38d76dc75942be061abf66c3b7"
+    },
+    {
+      "id": "dsh-channel-xiaoheihe",
+      "name": "小黑盒接入通道（dsh-channel-xiaoheihe）",
+      "platform": "xiaoheihe",
+      "version": "0.1.0",
+      "description": "小黑盒真实个人账号接入通道：Cookie/可选扫码登录、轻重分离轮询、消息收发与只读动态/帖子原子接口，通过本地回环 HTTP 交付给 dsh-companion（零人设、零记忆、零回复决策）",
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-xiaoheihe-0.1.0.tgz",
+      "sha256": "3483686bb27808f54f8db8bca9859f8d4b0e42af0f54418c860593b682b3f3a2"
+    },
+    {
+      "id": "dsh-channel-douyin",
+      "name": "抖音接入通道（dsh-channel-douyin）",
+      "platform": "douyin",
+      "version": "0.1.0",
+      "description": "抖音接入通道：扫码/短信登录、私信与群聊收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.0.tgz",
+      "sha256": "a69e0ba1f1e6b39444c7a6e36a0ee4a304c452f3d5906983bbaa8328875d34ec"
+    }
+  ]
+}
