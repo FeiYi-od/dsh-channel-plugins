@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T18:49:43.952Z",
+  "updatedAt": "2026-12-12T13:07:53.045Z",
   "plugins": [
     {
       "id": "dsh-channel-bilibili",
       "name": "B 站接入通道（dsh-channel-bilibili）",
       "platform": "bilibili",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "description": "B 站接入通道：登录、私信轮询、直播弹幕，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.8.tgz",
-      "sha256": "7fa3fb11a3d8a00dec4be055138b1b0eb0c52aaed015ba91d6d80b4c88eb4fb5"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.9.tgz",
+      "sha256": "a71d9bdfd8df87bc59b5babcac14debc78c4e715a82b245a6a07b1ea80dce754"
     },
     {
       "id": "dsh-channel-wechat",
