@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T17:40:08.364Z",
+  "updatedAt": "2026-12-13T18:01:51.551Z",
   "plugins": [
     {
       "id": "dsh-channel-bilibili",
@@ -24,10 +24,10 @@
       "id": "dsh-channel-zhihu",
       "name": "知乎接入通道（dsh-channel-zhihu）",
       "platform": "zhihu",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "知乎接入通道：扫码登录、评论/通知轮询、私信收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-zhihu-0.1.1.tgz",
-      "sha256": "46f018d2888312e9ffaa744596eaff05ea42a613c0cffe6aee9632368ab3a989"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-zhihu-0.1.2.tgz",
+      "sha256": "dae65a450f976ca935fe18188823a95495ccebdcb17e6629e3157cb3d30607df"
     },
     {
       "id": "dsh-channel-xiaoheihe",
@@ -42,10 +42,10 @@
       "id": "dsh-channel-douyin",
       "name": "抖音接入通道（dsh-channel-douyin）",
       "platform": "douyin",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "抖音接入通道：扫码/短信登录、私信与群聊收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.4.tgz",
-      "sha256": "f16282a43a4a4b7bf9ecaddd3b0c795bc41312deea2dcf59bdf405f01a39af40"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.5.tgz",
+      "sha256": "35e00bb0e9d4a732449bd6f5733361c6d228bb97588a2628fe4bc3f747b90558"
     },
     {
       "id": "dsh-channel-tieba",
