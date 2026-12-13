@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T06:37:53.970Z",
+  "updatedAt": "2026-12-13T17:22:31.691Z",
   "plugins": [
     {
       "id": "dsh-channel-bilibili",
@@ -33,19 +33,19 @@
       "id": "dsh-channel-xiaoheihe",
       "name": "小黑盒接入通道（dsh-channel-xiaoheihe）",
       "platform": "xiaoheihe",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "小黑盒真实个人账号接入通道：Cookie/可选扫码登录、轻重分离轮询、消息收发与只读动态/帖子原子接口，通过本地回环 HTTP 交付给 dsh-companion（零人设、零记忆、零回复决策）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-xiaoheihe-0.1.1.tgz",
-      "sha256": "7d85c128440166614db42b6d206d99c17d0a8c267d1d0b18306cd5c84c885644"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-xiaoheihe-0.1.2.tgz",
+      "sha256": "5f50c5649c3e600fcf46c4e5744ba101b399bb08c2a1893cc4c39a50360240ad"
     },
     {
       "id": "dsh-channel-douyin",
       "name": "抖音接入通道（dsh-channel-douyin）",
       "platform": "douyin",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "抖音接入通道：扫码/短信登录、私信与群聊收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.2.tgz",
-      "sha256": "b52d3870d651b6cf9542712d10e2107831ffb2c891b010868ed1e900958688ea"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.3.tgz",
+      "sha256": "c4bb80e5c98dd368214eab93b407af5a9de519dea9abddc55a3ef8459aea6b8f"
     },
     {
       "id": "dsh-channel-tieba",
