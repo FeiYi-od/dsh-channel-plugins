@@ -1,51 +1,60 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:07:53.045Z",
+  "updatedAt": "2026-12-13T06:14:37.993Z",
   "plugins": [
     {
       "id": "dsh-channel-bilibili",
       "name": "B 站接入通道（dsh-channel-bilibili）",
       "platform": "bilibili",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "description": "B 站接入通道：登录、私信轮询、直播弹幕，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.9.tgz",
-      "sha256": "a71d9bdfd8df87bc59b5babcac14debc78c4e715a82b245a6a07b1ea80dce754"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.10.tgz",
+      "sha256": "eb6f25f8e87b8e8db2f7b06555162a5b775d55e88c663f95d2c2b924778e5d08"
     },
     {
       "id": "dsh-channel-wechat",
       "name": "微信接入通道（dsh-channel-wechat）",
       "platform": "wechat",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "微信真实账号接入通道：多后端纯协议适配器（WeChatPadPro / agent-wechat，预留 gewechat / onebot11-bridge），通过本地回环 HTTP 把消息交给消费者插件（零人设、零记忆、零回复判断、零主动日程）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-wechat-0.1.0.tgz",
-      "sha256": "a199cd49889d5959ae62e0395a355cbcc32e2480587fbd64f63ae23ffed2f714"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-wechat-0.1.1.tgz",
+      "sha256": "564a17770fb3ff7e5c531ea5fdf9d579e94eda7cb8a3fcc16421d4a396e6cf89"
     },
     {
       "id": "dsh-channel-zhihu",
       "name": "知乎接入通道（dsh-channel-zhihu）",
       "platform": "zhihu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "知乎接入通道：扫码登录、评论/通知轮询、私信收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-zhihu-0.1.0.tgz",
-      "sha256": "43a8e2afd7c4c60a9458927cb07d5d48bddd2a38d76dc75942be061abf66c3b7"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-zhihu-0.1.1.tgz",
+      "sha256": "46f018d2888312e9ffaa744596eaff05ea42a613c0cffe6aee9632368ab3a989"
     },
     {
       "id": "dsh-channel-xiaoheihe",
       "name": "小黑盒接入通道（dsh-channel-xiaoheihe）",
       "platform": "xiaoheihe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "小黑盒真实个人账号接入通道：Cookie/可选扫码登录、轻重分离轮询、消息收发与只读动态/帖子原子接口，通过本地回环 HTTP 交付给 dsh-companion（零人设、零记忆、零回复决策）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-xiaoheihe-0.1.0.tgz",
-      "sha256": "3483686bb27808f54f8db8bca9859f8d4b0e42af0f54418c860593b682b3f3a2"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-xiaoheihe-0.1.1.tgz",
+      "sha256": "7d85c128440166614db42b6d206d99c17d0a8c267d1d0b18306cd5c84c885644"
     },
     {
       "id": "dsh-channel-douyin",
       "name": "抖音接入通道（dsh-channel-douyin）",
       "platform": "douyin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "抖音接入通道：扫码/短信登录、私信与群聊收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.0.tgz",
-      "sha256": "a69e0ba1f1e6b39444c7a6e36a0ee4a304c452f3d5906983bbaa8328875d34ec"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.1.tgz",
+      "sha256": "c8e3578b35c0929ef91e63cf80b9d6377cc1a54c4a5f99a7363b6ed85bd1fd82"
+    },
+    {
+      "id": "dsh-channel-tieba",
+      "name": "百度贴吧接入通道（dsh-channel-tieba）",
+      "platform": "tieba",
+      "description": "按吧名或主题浏览公开帖子，验证后接收回复和提及。默认只读，可开启手动回帖或新提及回复。另需 Python 3.11+ 及随包说明中的依赖。",
+      "version": "0.1.0",
+      "sha256": "39cc004d3663a44079a676ca8027d8bf304e73d554ed2f6808efd8db9980cda8",
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-tieba-0.1.0.tgz"
     }
   ]
 }
