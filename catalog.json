@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T06:14:37.993Z",
+  "updatedAt": "2026-12-13T06:37:53.970Z",
   "plugins": [
     {
       "id": "dsh-channel-bilibili",
@@ -42,10 +42,10 @@
       "id": "dsh-channel-douyin",
       "name": "抖音接入通道（dsh-channel-douyin）",
       "platform": "douyin",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "抖音接入通道：扫码/短信登录、私信与群聊收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.1.tgz",
-      "sha256": "c8e3578b35c0929ef91e63cf80b9d6377cc1a54c4a5f99a7363b6ed85bd1fd82"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.2.tgz",
+      "sha256": "b52d3870d651b6cf9542712d10e2107831ffb2c891b010868ed1e900958688ea"
     },
     {
       "id": "dsh-channel-tieba",
