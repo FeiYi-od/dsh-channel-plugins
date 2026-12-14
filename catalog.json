@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T04:39:26.921Z",
+  "updatedAt": "2026-12-14T11:34:07.936Z",
   "plugins": [
     {
       "id": "dsh-channel-bilibili",
       "name": "B 站接入通道（dsh-channel-bilibili）",
       "platform": "bilibili",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "description": "B 站接入通道：登录、私信轮询、直播弹幕，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.10.tgz",
-      "sha256": "eb6f25f8e87b8e8db2f7b06555162a5b775d55e88c663f95d2c2b924778e5d08"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-bilibili-0.1.11.tgz",
+      "sha256": "2e3f2ce718ac92ded547258e26c5246f186747a7b0be988e80c23d5b26fe7aaa"
     },
     {
       "id": "dsh-channel-wechat",
@@ -42,10 +42,10 @@
       "id": "dsh-channel-douyin",
       "name": "抖音接入通道（dsh-channel-douyin）",
       "platform": "douyin",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "description": "抖音接入通道：扫码/短信登录、私信与群聊收发，通过本地 HTTP 把消息交给消费者插件（不内置人格、不判断、不起 agent）",
-      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.6.tgz",
-      "sha256": "dc1518e60d8ca9f942fe1bbda960ce6723d8c05c5c2c8e7c09b4bc938d9e85a6"
+      "downloadUrl": "https://raw.githubusercontent.com/FeiYi-od/dsh-channel-plugins/main/packages/dsh-channel-douyin-0.1.7.tgz",
+      "sha256": "04f517cf65ccc2259d84660f3e8cf6398704d10f23a2a8c7ac9a996e454ab48b"
     },
     {
       "id": "dsh-channel-tieba",
